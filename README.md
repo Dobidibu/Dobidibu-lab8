@@ -7,7 +7,7 @@
 
 **Репозиторий:** https://github.com/Dobidibu/Dobidibu-lab8
 
-**GitHub Pages:** 
+**GitHub Pages:** https://dobidibu.github.io/Dobidibu-lab8/
 
 ## Описание
 
